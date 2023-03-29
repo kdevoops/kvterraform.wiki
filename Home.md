@@ -17,6 +17,6 @@ file - resource
 Terraform init  -> Plan -> Apply
 Init: Download files for this resource
 Plan: Actions that need to be done to achive the desired state.
-Execute actions to achive the desired state.
+Apply: Execute actions to achive the desired state.
 
 .terraform.lock.hcl - can be moved with project to save versions of providers if it needed.
