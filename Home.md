@@ -1,11 +1,10 @@
 
 terraform --version
 
-
-`resource "local_file" "foo" {`
-  `content  = "foo!"`
-  `filename = "${path.module}/foo.bar"`
-`}`
+    resource "local_file" "foo" {
+      content  = "foo!"
+      filename = "${path.module}/foo.bar"
+    }
 
 Where resource type - local_file
 Resource name - games
